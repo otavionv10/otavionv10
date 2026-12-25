@@ -10,6 +10,23 @@ Desenvolvedor e cientista de dados em São José do Rio Preto/SP, com mais de 20
 | [Inteligência do Voto](https://github.com/otavionv10/inteligencia-do-voto) | Ciência de dados eleitoral e geoespacial com dados públicos do TSE e do IBGE | Python, DuckDB, SQL, Leaflet |
 | [Carteira Tendência B3](https://github.com/otavionv10/carteira-tendencia-b3) | Pesquisa quantitativa na B3: backtest sem viés de sobrevivência, walk-forward e Monte Carlo | Python, pandas, MetaTrader 5 |
 
+### 📊 Ciência de dados
+
+Especialidades: **Data Science · Machine Learning · Data Engineering · Business Intelligence · Quantitative Finance · Geospatial Analytics · Generative AI & Autonomous Agents**
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" height="40" alt="Python"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="40" height="40" alt="pandas"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="40" height="40" alt="PostgreSQL"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="40" height="40" alt="MySQL"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="40" height="40" alt="PHP"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" height="40" alt="JavaScript"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" height="40" alt="Git"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" width="40" height="40" alt="Docker"/>
+
+| Projeto | O que é | Estado |
+|---|---|---|
+| [Inteligência do Voto](https://github.com/otavionv10/inteligencia-do-voto) | Dados eleitorais e geoespaciais TSE + IBGE, índices e mapas | Concluído |
+| AVM de apartamentos SP | Precificação com LightGBM e SHAP, erro médio de 14,0% e R² de 0,88 no teste | Concluído |
+| [Carteira Tendência B3](https://github.com/otavionv10/carteira-tendencia-b3) | Pesquisa quantitativa: backtest sem viés de sobrevivência, walk-forward e Monte Carlo | Em desenvolvimento |
+| TradingAgents | Sistema multiagente com LLMs, avaliação em modo sombra e controle de custos | Experimento |
+| [Índice do Imóvel](https://www.indiceimobiliario.com.br) | Mais de 45 índices e 27 painéis de inteligência imobiliária | Em desenvolvimento |
+| Pipeline de dados imobiliários | Coleta automatizada e ETL de anúncios com georreferência | Em desenvolvimento |
+
+Casos completos, com método e resultados, no [portfólio de dados](https://hubdropshipping.com.br/portfolio/dados/).
+
 ### Sites e sistemas que construí
 
 | Projeto | O que é | Stack |
