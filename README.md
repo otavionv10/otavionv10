@@ -19,7 +19,7 @@ Especialidades: **Data Science · Machine Learning · Data Engineering · Busine
 | Projeto | O que é | Estado |
 |---|---|---|
 | [Inteligência do Voto](https://github.com/otavionv10/inteligencia-do-voto) | Dados eleitorais e geoespaciais TSE + IBGE, índices e mapas | Concluído |
-| AVM de apartamentos SP | Precificação com LightGBM e SHAP, erro médio de 14,0% e R² de 0,88 no teste | Concluído |
+| AVM de apartamentos SP | Precificação com LightGBM, erro médio de 14,0% e R² de 0,88 no teste | Concluído |
 | [Carteira Tendência B3](https://github.com/otavionv10/carteira-tendencia-b3) | Pesquisa quantitativa: backtest sem viés de sobrevivência, walk-forward e Monte Carlo | Em desenvolvimento |
 | TradingAgents | Sistema multiagente com LLMs, avaliação em modo sombra e controle de custos | Experimento |
 | [Índice do Imóvel](https://www.indiceimobiliario.com.br) | Mais de 45 índices e 27 painéis de inteligência imobiliária | Em desenvolvimento |
